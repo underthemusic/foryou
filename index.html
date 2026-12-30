@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New Year tree for Robiya</title>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="bar">
+  <button id="snd" aria-pressed="true" aria-label="Sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6L8 10z" fill="currentColor"/><path class="on" d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/><path class="off" d="M17 9.5l5 5M22 9.5l-5 5"/></svg></button>
+  <div id="lang" role="group" aria-label="Language">
+    <button id="en" lang="en" aria-pressed="true" aria-label="English">Eng</button>
+    <button id="ru" lang="ru" aria-pressed="false" aria-label="Русский">Рус</button>
+  </div>
+</div>
+
+<!-- 1. Hello -->
+<section class="view" id="hello">
+  <div id="hangs" aria-hidden="true"></div>
+  <h1 id="hi"></h1>
+  <div id="arch"><div class="pic"><img id="p4" src="images/photo-4.jpg" alt=""></div><canvas id="gar"></canvas><canvas id="garL"></canvas></div>
+  <p data-t="wait"></p>
+  <button class="go" id="enter" data-t="enter"></button>
+</section>
+
+<!-- 2. Room with the tree -->
+<section class="view" id="room" aria-hidden="true" inert>
+  <div class="lay" id="L1"><canvas id="bg"></canvas><canvas id="win"></canvas><div id="rays"></div></div>
+  <div class="lay" id="L2"><canvas id="tree"></canvas><div id="decs"></div><canvas id="lights"></canvas><div id="star"><i class="off"></i><i class="lit"></i></div><div id="orns"></div><div id="frs"></div></div>
+  <div id="head"><h2 id="ttl"></h2></div>
+  <div id="foot"><p id="hint" aria-live="polite"></p><button class="go" id="again" data-t="again" hidden></button></div>
+</section>
+
+<!-- 3. Inside the bauble -->
+<div class="view" id="wish" role="dialog" aria-modal="true" aria-labelledby="wt" aria-describedby="wp">
+  <div class="in"><div class="ph" id="ph"><img id="wi" alt=""></div><div class="tx"><h2 id="wt"></h2><p id="wp"></p><button class="go" id="shut"></button></div></div>
+</div>
+<canvas id="fx"></canvas>
+
+<script src="js/script.js"></script>
+</body>
+</html>
